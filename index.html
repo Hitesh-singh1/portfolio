@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hitesh Singh portfolio</title>
+<meta name="description" content="Portfolio of Hitesh Singh, web developer and student at TCET.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark">HS</div>
+  <div class="loader-bar"><i id="loaderFill"></i></div>
+  <div class="loader-num" id="loaderNum">0%</div>
+</div>
+<div class="wipe" id="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#home">HS<span>.</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div>
+      <p class="hello"><span class="dot"></span>Student at TCET</p>
+      <h1 class="name" aria-label="Hitesh Singh">
+        <span class="word" aria-hidden="true">Hitesh</span>
+        <span class="word lime" aria-hidden="true">Singh</span>
+      </h1>
+      <p class="role">I'm a <span id="typed">web developer</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="lead">I build web apps, from the button you click to the database behind it.</p>
+      <div class="actions">
+        <a class="btn solid magnetic" href="#projects">See my projects</a>
+        <a class="btn magnetic" href="#contact">Contact me</a>
+      </div>
+    </div>
+
+    <!-- To show your photo instead of this code box, replace this block with: <img src="photo.jpg" alt="Hitesh Singh"> -->
+    <div class="codebox">
+      <div class="float">
+        <div class="code tilt">
+          <div class="code-top"><i></i><i></i><i></i><span>hitesh.js</span></div>
+<pre><span class="ln" style="--i:0"><span class="k">const</span> developer = {</span><span class="ln" style="--i:1">  name: <span class="s">"Hitesh Singh"</span>,</span><span class="ln" style="--i:2">  college: <span class="s">"TCET"</span>,</span><span class="ln" style="--i:3">  front: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JS"</span>],</span><span class="ln" style="--i:4">  back: [<span class="s">"Node.js"</span>, <span class="s">"Express"</span>, <span class="s">"PHP"</span>],</span><span class="ln" style="--i:5">  database: <span class="s">"MongoDB"</span>,</span><span class="ln" style="--i:6">  learning: <span class="s">"Python"</span>,</span><span class="ln" style="--i:7">};</span><span class="ln" style="--i:8"></span><span class="ln" style="--i:9"><span class="p">// Let's build something</span></span></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bands" aria-hidden="true">
+  <div class="band one"><div class="track"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>PHP</span><span>Python</span></div></div>
+  <div class="band two"><div class="track"><span>Web developer</span><span>TCET student</span><span>Builder</span><span>Learner</span></div></div>
+</div>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <h2 class="title" data-reveal>About me</h2>
+    <div class="about-grid">
+      <p class="about" id="aboutText">I'm Hitesh, a web developer and student at TCET. I like working on every layer of a website: the page, the server and the database. So far I've worked on tournament, event, employee and movie ticket systems, plus a tool that turns images into PDFs right in your browser. Right now I'm learning Python.</p>
+      <div class="orbit" aria-hidden="true">
+        <div class="core">HS</div>
+        <div class="ring r1"><span style="--a:0deg"><b>HTML</b></span><span style="--a:120deg"><b>CSS</b></span><span style="--a:240deg"><b>JS</b></span></div>
+        <div class="ring r2"><span style="--a:0deg"><b>Node.js</b></span><span style="--a:72deg"><b>Express</b></span><span style="--a:144deg"><b>MongoDB</b></span><span style="--a:216deg"><b>PHP</b></span><span style="--a:288deg"><b>Python</b></span></div>
+      </div>
+    </div>
+    <ul class="facts">
+      <li data-reveal><b>Studying at</b><span>TCET</span></li>
+      <li data-reveal style="--d:.12s"><b>Focus</b><span>Web apps</span></li>
+      <li data-reveal style="--d:.24s"><b>Learning now</b><span>Python</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section class="sec" id="skills">
+  <div class="wrap">
+    <h2 class="title" data-reveal>Skills</h2>
+    <div class="skills">
+      <div data-reveal><div class="skill spot tilt"><span class="glyph">&lt;/&gt;</span><h3>Front end</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div></div>
+      <div data-reveal style="--d:.1s"><div class="skill spot tilt"><span class="glyph">{ }</span><h3>Back end</h3><ul><li>Node.js</li><li>Express</li><li>PHP</li></ul></div></div>
+      <div data-reveal style="--d:.2s"><div class="skill spot tilt"><span class="glyph">[ ]</span><h3>Database</h3><ul><li>MongoDB</li></ul></div></div>
+      <div data-reveal style="--d:.3s"><div class="skill spot tilt"><span class="glyph">&gt;&gt;&gt;</span><h3>Learning</h3><ul><li>Python</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section class="sec" id="projects">
+  <div class="wrap">
+    <h2 class="title" data-reveal>Projects</h2>
+    <div class="filters" role="group" aria-label="Filter projects" data-reveal>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="js" aria-pressed="false">JavaScript</button>
+      <button type="button" data-filter="mongo" aria-pressed="false">MongoDB</button>
+      <button type="button" data-filter="php" aria-pressed="false">PHP</button>
+    </div>
+
+    <!-- To add a link to a project, put this inside its "text" block:
+         <a class="btn" href="YOUR-LINK" target="_blank" rel="noopener">View code</a> -->
+    <div class="grid" id="grid">
+      <article class="card wide" data-tags="js">
+        <div data-reveal style="height:100%"><div class="inner spot tilt">
+          <div class="scene" aria-hidden="true"><div class="stage"><i class="shot"></i><i class="shot"></i><i class="shot"></i><div class="page">PDF</div></div></div>
+          <div class="text">
+            <h3>ImgPDF</h3>
+            <p>Turns images into a PDF inside the browser, so nothing is uploaded. Drag in pictures, rotate or remove them, pick the page layout and save.</p>
+            <ul class="tags"><li>HTML</li><li>JavaScript</li><li>jsPDF</li></ul>
+            <ul class="features"><li>Drag and drop images</li><li>Page size, orientation and margin settings</li><li>1, 2 or 4 column layouts</li><li>Rotate or delete single images</li></ul>
+            <button type="button" class="details">View details →</button>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="card" data-tags="js mongo">
+        <div data-reveal style="height:100%"><div class="inner spot tilt">
+          <div class="scene s-br" aria-hidden="true"><div class="stage">
+            <svg viewBox="0 0 280 140">
+              <path class="base" d="M20 15H90V40H160M20 65H90V40M20 80H90V105H160M20 130H90V105M160 40V105M160 70H256"/>
+              <path class="run" pathLength="100" d="M20 15H90V40H160V70H256"/>
+              <path class="run" pathLength="100" d="M20 130H90V105H160V70H256"/>
+              <circle cx="262" cy="70" r="8"/>
+            </svg>
+          </div></div>
+          <div class="text">
+            <h3>Sports Tournament Management</h3>
+            <p>Manages tournaments, teams, players, venues and matches, with results, points tables and search filters.</p>
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+            <ul class="features"><li>Tournaments, teams, players and venues</li><li>Matches, results and points table</li><li>Search filters</li></ul>
+            <button type="button" class="details">View details →</button>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="card" data-tags="mongo">
+        <div data-reveal style="height:100%;--d:.12s"><div class="inner spot tilt">
+          <div class="scene" aria-hidden="true"><div class="stage">
+            <div class="doc"><i style="width:40px"></i><i style="width:80px"></i><i style="width:30px"></i></div>
+            <div class="doc"><i style="width:60px"></i><i style="width:45px"></i><i style="width:55px"></i></div>
+            <div class="doc"><i style="width:35px"></i><i style="width:95px"></i></div>
+            <div class="doc"><i style="width:70px"></i><i style="width:35px"></i><i style="width:40px"></i></div>
+          </div></div>
+          <div class="text">
+            <h3>Employee Performance Management</h3>
+            <p>A database project for employee performance records, with create, read, update and delete, filtered queries, aggregation and text search.</p>
+            <ul class="tags"><li>MongoDB</li></ul>
+            <ul class="features"><li>Create, read, update and delete records</li><li>Logical and comparison filters</li><li>Aggregation pipelines</li><li>Indexing and text search</li></ul>
+            <button type="button" class="details">View details →</button>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="card" data-tags="js mongo">
+        <div data-reveal style="height:100%"><div class="inner spot tilt">
+          <div class="scene" aria-hidden="true"><div class="stage"><div class="cal" id="cal"></div></div></div>
+          <div class="text">
+            <h3>College Event Management</h3>
+            <p>A college events website for browsing events, registering, checking results and exploring clubs, with an admin side.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>MongoDB</li></ul>
+            <ul class="features"><li>Event list and event details</li><li>Registration and a My Events page</li><li>Results, clubs and reports</li><li>Admin page</li></ul>
+            <button type="button" class="details">View details →</button>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="card" data-tags="php">
+        <div data-reveal style="height:100%;--d:.12s"><div class="inner spot tilt">
+          <div class="scene" aria-hidden="true"><div class="stage"><div class="screen"></div><div class="seats" id="seats"></div></div></div>
+          <div class="text">
+            <h3>Movie Ticket Booking</h3>
+            <p>A web app for booking movie tickets.</p>
+            <ul class="tags"><li>PHP</li></ul>
+            <button type="button" class="details">View details →</button>
+          </div>
+        </div></div>
+      </article>
+    </div>
+
+    <div class="more" data-reveal><a class="btn magnetic" href="https://github.com/Hitesh-singh1" target="_blank" rel="noopener">See my code on GitHub</a></div>
+  </div>
+</section>
+
+<!-- ===================== TERMINAL ===================== -->
+<section class="sec" id="terminal">
+  <div class="wrap">
+    <h2 class="title" data-reveal>Terminal</h2>
+    <p class="hint">Type a command or tap one below.</p>
+    <div class="term" data-reveal>
+      <div class="code-top"><i></i><i></i><i></i><span>hitesh@portfolio</span></div>
+      <div class="term-out" id="termOut" aria-live="polite"><p>Welcome. Type <b>help</b> to begin.</p></div>
+      <form class="term-in" id="termForm"><label for="cmd">$</label><input id="cmd" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="help"></form>
+    </div>
+    <div class="chips" id="chips"><button type="button">help</button><button type="button">about</button><button type="button">skills</button><button type="button">projects</button><button type="button">contact</button><button type="button">sudo hire hitesh</button><button type="button">clear</button></div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <h2 class="huge" data-reveal>Let's build<br><em>something.</em></h2>
+    <div class="mail" data-reveal>
+      <a href="mailto:hiteshjitendrasingh2007@gmail.com" id="mail">hiteshjitendrasingh2007@gmail.com</a>
+      <button type="button" class="btn solid magnetic" id="copy">Copy email</button>
+    </div>
+    <ul class="links">
+      <li data-reveal><a href="https://github.com/Hitesh-singh1" target="_blank" rel="noopener"><b>GitHub</b><span>Hitesh-singh1</span><i aria-hidden="true">↗</i></a></li>
+      <li data-reveal style="--d:.1s"><a href="https://www.linkedin.com/in/hitesh-singh-981656303/" target="_blank" rel="noopener"><b>LinkedIn</b><span>hitesh-singh</span><i aria-hidden="true">↗</i></a></li>
+      <li data-reveal style="--d:.2s"><a href="https://www.instagram.com/hitesh.singh_01/" target="_blank" rel="noopener"><b>Instagram</b><span>@hitesh.singh_01</span><i aria-hidden="true">↗</i></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<dialog class="detail" id="detail" aria-labelledby="dTitle">
+  <button type="button" class="close" id="close" aria-label="Close">×</button>
+  <div id="dBody"></div>
+</dialog>
+
+<footer><div class="wrap"><span>© 2026 Hitesh Singh</span><a href="#home">Back to top ↑</a></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
